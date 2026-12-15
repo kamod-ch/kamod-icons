@@ -202,13 +202,13 @@ importers:
         specifier: 0.8.4
         version: 0.8.4
       '@playwright/test':
-        specifier: ^1.65.2
+        specifier: ^1.66.0
         version: 1.66.0
       '@tabler/icons':
         specifier: 3.52.0
         version: 3.52.0
       '@types/node':
-        specifier: ^26.6.11
+        specifier: ^26.6.12
         version: 26.6.12
       esbuild:
         specifier: ^0.28.2
@@ -220,7 +220,7 @@ importers:
         specifier: 7.12.2
         version: 7.12.2
       jsdom:
-        specifier: ^31.0.1
+        specifier: ^31.3.0
         version: 31.3.0
       lucide:
         specifier: 1.73.0
@@ -235,7 +235,7 @@ importers:
         specifier: ^11.3.0
         version: 11.3.0(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.8.3
+        specifier: ^6.8.4
         version: 6.8.4(preact@11.3.0)
       reicon:
         specifier: 1.2.5
@@ -247,7 +247,7 @@ importers:
         specifier: ^9.0.0
         version: 9.0.0(postcss@8.5.35)(tsx@4.23.16)(yaml@2.9.1)
       tsx:
-        specifier: ^4.23.15
+        specifier: ^4.23.16
         version: 4.23.16
       typescript:
         specifier: ~7.0.2
@@ -269,10 +269,10 @@ importers:
         version: 11.3.0(preact-render-to-string@6.8.4)
     devDependencies:
       '@kamod-ch/preactpress':
-        specifier: ^3.3.2
+        specifier: ^3.3.3
         version: 3.3.3(@babel/core@7.29.19)(@types/node@26.6.12)(esbuild@0.28.2)(rollup@4.71.0)(tsx@4.23.16)(yaml@2.9.1)
       tsx:
-        specifier: ^4.23.15
+        specifier: ^4.23.16
         version: 4.23.16
       typescript:
         specifier: ~7.0.2
@@ -2201,8 +2201,8 @@ packages:
   node-html-parser@6.1.13:
     resolution: {integrity: sha512-qIsTMOY4C/dAa5Q5vsobRpOOvPfC4pB61UVW2uSwZNUp0QU/jCekTal1vMmbO0DgdHeLUJpv/ARmDqErVxA3Sg==}
 
-  node-html-parser@9.0.21:
-    resolution: {integrity: sha512-HGMYwG8mb3+mbib2YfiaT3FK2ODqvMpEtWj8X5LqsFZkOPKfSitcgS7+txVALR4lGu8LMtU1jWUP++kTOoGalw==}
+  node-html-parser@9.0.22:
+    resolution: {integrity: sha512-R7HD3fEyVwkK7bTGYVEZSJF6XhTOvshPDSenuDVv7wDqXlnGxddVsyT3KkWFneKuTX0n2jnru3Hq01xEDbEPXA==}
 
   node-releases@2.0.69:
     resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
@@ -3127,7 +3127,7 @@ snapshots:
       markdown-it-emoji: 3.1.0
       markdown-it-mathjax3: 5.2.0
       minimist: 1.2.8
-      node-html-parser: 9.0.21
+      node-html-parser: 9.0.22
       picocolors: 1.1.1
       preact: 11.3.0(preact-render-to-string@6.8.4)
       preact-render-to-string: 6.8.4(preact@11.3.0)
@@ -4656,7 +4656,7 @@ snapshots:
       css-select: 5.2.2
       he: 1.2.0
 
-  node-html-parser@9.0.21:
+  node-html-parser@9.0.22:
     dependencies:
       css-select: 7.0.0
       entities: 8.1.0
