@@ -145,7 +145,7 @@
   },
   "devDependencies": {
     "@iconmind/icons": "0.8.4",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tabler/icons": "3.52.0",
     "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
